@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="/assets/logo.svg" alt="VAGLookup logo" width="10%"/>
+  <img src="./assets/logo.svg" alt="VAGLookup logo" width="10%"/>
 
   <h1>VAGLookup</h1>
 
